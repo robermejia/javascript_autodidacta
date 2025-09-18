@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f8ff;
+    margin: 0;
+    padding: 40px;
+}
+
+.control-panel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.control-panel input[type="number"] {
+    width: 80px;
+    padding: 6px;
+    border: 1px solid #1976d2;
+    border-radius: 4px;
+}
+
+.control-panel button {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.control-panel button:hover {
+    background: #1565c0;
+}
+
+.tiendas-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 0 auto;
+    justify-content: center; /* <-- Añade esta línea */
+}
+
+.tienda {
+    width: 150px;
+    background: #fff;
+    border: 1px solid #90caf9;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(25, 118, 210, 0.08);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tienda label {
+    font-size: 14px;
+    color: #1976d2;
+    margin-bottom: 2px;
+}
+
+.tienda input[type="text"],
+.tienda input[type="number"] {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #1976d2;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.tienda input[type="number"]::-webkit-inner-spin-button {
+    opacity: 0.7;
+}
+
+.tienda button {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 6px 0;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 6px;
+}
+
+.tienda button:hover {
+    background: #1565c0;
+}
+
+
+.resumen {
+    margin-left: 32px;
+    padding: 12px 18px;
+    background: #e3f2fd;
+    border-radius: 8px;
+    color: #1976d2;
+    font-size: 15px;
+    min-width: 220px;
+    box-shadow: 0 2px 8px rgba(25, 118, 210, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.tienda.max {
+    border: 2px solid #43a047;
+    background: #e8f5e9;
+}
+
+.tienda.min {
+    border: 2px solid #e53935;
+    background: #ffebee;
+}

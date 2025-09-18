@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="calculadora">
+        <div class="titulo">Calculadora Profesional</div>
+        <!-- Primera fila: Inputs -->
+        <div class="fila">
+            <input type="number" id="input1" placeholder="Valor 1">
+            <input type="number" id="input2" placeholder="Valor 2">
+        </div>
+        <!-- Segunda fila: Sumar, Restar, Multiplicar, Dividir -->
+        <div class="fila">
+            <button class="boton" onclick="sumar(input1Element, input2Element)">+</button>
+            <button class="boton" onclick="restar(input1Element, input2Element)">-</button>
+            <button class="boton" onclick="multiplicar(input1Element, input2Element)">*</button>
+            <button class="boton" onclick="dividir(input1Element, input2Element)">/</button>
+        </div>
+        <!-- Tercera fila: Potencia, Raíz -->
+        <div class="fila">
+            <button class="boton" onclick="potencia(input1Element, input2Element)">Potencia</button>
+            <button class="boton" onclick="raiz(input1Element, input2Element)">Raíz</button>
+        </div>
+        <!-- Cuarta fila: Valor absoluto, Random -->
+        <div class="fila">
+            <button class="boton" onclick="absoluto(salida)">Valor Absoluto</button>
+            <button class="boton" onclick="random(input1Element, input2Element)">Random</button>
+        </div>
+        <!-- Quinta fila: Salida -->
+        <div class="fila">
+            <div class="salida" id="salida"></div>
+        </div>
+        <!-- Sexta fila: Redondear decimales -->
+        <div class="fila">
+            <button class="boton" onclick="round(salida)">Round</button>
+            <button class="boton" onclick="floor(salida)">Floor</button>
+            <button class="boton" onclick="ceil(salida)">Ceil</button>
+        </div>
+        <div class="fila">
+            <button class="boton" onclick="reset(input1Element, input2Element, salida)">Reset</button>
+        </div>
+    </div>
+
+    <audio id="audio" src="tecla.mp3" type="audio/mpeg"></audio>
+
+</body>
+<script src="main.js"></script>
+
+</html>

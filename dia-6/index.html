@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grades App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calificaciones</h1>
+        <form id="grades-form">
+            <input type="number" id ="cal1" placeholder="Calificación 1" required>
+            <input type="number" id ="cal2" placeholder="Calificación 2" required>
+            <input type="number" id ="cal3" placeholder="Calificación 3" required>
+            <input type="number" id ="cal4" placeholder="Calificación 4" required>
+            <input type="number" id ="cal5" placeholder="Calificación 5" required>
+            <div class="buttons">
+                <button onclick="verLista()" type="button">Lista de Notas</button>
+                <button onclick="calcularPromedio()" type="button">Promedio</button>
+                <button onclick="obtenerMasAlta()" type="button">Más Alta</button>
+                <button onclick="obtenerAplazos()" type="button">Aplazos</button>
+            </div>
+        </form>
+        <ol id="result"></ol>
+    </div>
+    <audio id="tecla" src="tecla.mp3" type="audio/mp3"></audio>
+</body>
+<script src="main.js"></script>
+</html>
